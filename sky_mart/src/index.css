@@ -1,0 +1,67 @@
+@import "tailwindcss";
+body {
+  font-family:
+    DM Sans,
+    sans-serif;
+  background: #0d0d0d;
+  color: #f7f7f7;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-volt {
+  --tw-bg-opacity: 1;
+  background-color: rgb(200 244 0 / var(--tw-bg-opacity, 1));
+}
+.text-ink {
+  --tw-text-opacity: 1;
+  color: rgb(13 13 13 / var(--tw-text-opacity, 1));
+}
+.font-heading {
+  font-family: "Syne", sans-serif;
+}
+.font-body {
+  font-family:
+    Cabinet Grotesk,
+    DM Sans,
+    sans-serif;
+}
+
+.text-volt {
+  --tw-text-opacity: 1;
+  color: rgb(200 244 0 / var(--tw-text-opacity, 1));
+}
+.nav-link.active {
+    --tw-text-opacity: 1;
+    color: rgb(200 244 0 / var(--tw-text-opacity, 1));
+}
+
+
+.btn-volt {
+    border-radius: 1rem;
+    --tw-bg-opacity: 1;
+    background-color: rgb(200 244 0 / var(--tw-bg-opacity, 1));
+    padding: .75rem 1.5rem;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+    --tw-text-opacity: 1;
+    color: rgb(13 13 13 / var(--tw-text-opacity, 1));
+    transition-property: all;
+    transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+    transition-duration: .15s;
+}
+
+
+.btn-ghost {
+    border-radius: 1rem;
+    border-width: 1px;
+    border-color: #ffffff26;
+    padding: .75rem 1.5rem;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    color: #ffffffb3;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+    transition-duration: .15s;
+}
