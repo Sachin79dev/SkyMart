@@ -3,7 +3,7 @@ import "./index.css";
 import { AuthProvider } from "./context/AuthContext.jsx";
 import { ToastContainer } from "react-toastify";
 import AppRoutes from "./routes/AppRoutes.jsx";
-import "react-toastify/dist/ReactToastify.css";
+import { ToastContainer } from "react-toastify";
 
 createRoot(document.getElementById("root")).render(
   <AuthProvider>
